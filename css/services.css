@@ -1,0 +1,530 @@
+/* ==================================================
+   SERVICES PAGE – PREMIUM (OPTIMIZED)
+================================================== */
+
+/* ---------------- HERO ---------------- */
+.services-hero {
+  position: relative;
+  padding: 130px 20px 110px;
+  background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+.badge {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 999px;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+}
+.badge-hover:hover {
+  box-shadow: 0 14px 30px rgba(199, 8, 8, 0.6);
+}
+.services-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 40, 80, 0.92),
+    rgba(0, 40, 80, 0.75)
+  );
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.services-hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.services-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+.hero-btn {
+  background: #dc2d27;
+  color: #fff;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 999px;
+  transition: all 0.25s ease;
+}
+
+.hero-btn:hover {
+  background: #dbeafe;
+  transform: translateY(-2px);
+}
+
+/* ---------------- SERVICES GRID ---------------- */
+.services-section {
+  padding: 90px 0;
+  background: #f8fafc;
+}
+
+/* CARD */
+.premium-card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+}
+
+.premium-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 60px rgba(2, 6, 23, 0.15);
+}
+
+/* IMAGE */
+.service-image {
+  height: 190px;
+  background: #e5e7eb;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* CONTENT */
+.service-content {
+  padding: 26px 24px 30px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.service-content h4 {
+  font-size: 20px;
+  font-weight: 800;
+  color: #003258;
+  margin-bottom: 8px;
+}
+
+.service-content p {
+  font-size: 15.5px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+/* LIST */
+.service-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+}
+
+.service-content ul li {
+  font-size: 14.5px;
+  color: #374151;
+  margin-bottom: 6px;
+  padding-left: 18px;
+  position: relative;
+}
+
+.service-content ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #dc2d27;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* CTA */
+.service-btn {
+  margin-top: auto;
+  font-weight: 700;
+  color: #003258;
+  border-bottom: 2px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.service-btn:hover {
+  color: #dc2d27;
+  border-color: #dc2d27;
+}
+
+/* ---------------- PROCESS ---------------- */
+.process-section {
+  background: #ffffff;
+  padding: 90px 0;
+}
+
+.process-box {
+  background: #f8fafc;
+  border-radius: 18px;
+  padding: 34px 22px;
+  text-align: center;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  box-shadow: 0 14px 35px rgba(2, 6, 23, 0.06);
+}
+
+.process-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 60px rgba(2, 6, 23, 0.14);
+}
+
+.process-box span {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+  display: inline-block;
+  border-radius: 50%;
+  background: #dc2d27;
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+/* ---------------- CTA ---------------- */
+.cta-premium {
+  background: linear-gradient(135deg, #003258, #001f3f);
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.cta-premium h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.cta-premium p {
+  font-size: 17px;
+  color: #dbeafe;
+  max-width: 700px;
+  margin: 0 auto 28px;
+}
+
+.cta-premium .btn {
+  background: #dc2d27;
+  color: #fff;
+  padding: 14px 38px;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: transform 0.25s ease;
+}
+
+.cta-premium .btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+  .services-hero h1 {
+    font-size: 34px;
+  }
+
+  .services-hero p {
+    font-size: 16px;
+  }
+
+  .service-image {
+    height: 170px;
+  }
+
+  .service-content h4 {
+    font-size: 18px;
+  }
+}
+
+/* ==================================================
+   SERVICE Detials HERO – PREMIUM
+================================================== */
+.service-hero {
+  padding: 160px 0 140px;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(255, 255, 255, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #dc2626 0%, #7c2d12 45%, #020617 100%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.service-hero h1 {
+  font-size: 56px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.service-hero p {
+  font-size: 18px;
+  max-width: 720px;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.service-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  margin-bottom: 18px;
+}
+
+/* Hero Button */
+.hero-btn {
+  padding: 16px 42px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #020617;
+  transition: all 0.35s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 50px rgba(255, 255, 255, 0.35);
+}
+
+/* ==================================================
+   SERVICE SECTION
+================================================== */
+.service-section {
+  padding: 120px 0 60px 0;
+  background: #ffffff;
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #020617;
+}
+
+/* Checklist */
+.service-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.service-list li {
+  position: relative;
+  padding: 14px 0 14px 38px;
+  font-size: 17px;
+  color: #334155;
+}
+
+.service-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image Card */
+.service-image-wrap {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 30px 80px rgba(2, 6, 23, 0.12);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.service-image-wrap img {
+  border-radius: 14px;
+}
+
+.service-image-wrap:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 50px 120px rgba(2, 6, 23, 0.2);
+}
+
+/* ==================================================
+   PROCESS SECTION
+================================================== */
+.process-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, #ffffff 0%, #f6f9fc 100%);
+}
+
+.process-section .section-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Process Card */
+.process-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px 28px;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  transition: all 0.4s ease;
+}
+
+.process-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, #e11d48, #9333ea);
+}
+
+.process-card:hover {
+  transform: translateY(-12px) rotateX(4deg) rotateY(-4deg);
+  box-shadow: 0 40px 80px rgba(15, 23, 42, 0.18);
+}
+
+.process-card h4 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #020617;
+}
+
+.process-card p {
+  font-size: 16px;
+  color: #475569;
+  margin: 0;
+}
+
+/* ==================================================
+   PREMIUM CTA SECTION
+================================================== */
+.cta-premium {
+  padding: 120px 0 140px;
+  margin-bottom: 80px;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(255, 255, 255, 0.12),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #020617 0%, #042f4a 100%);
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-premium h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.cta-premium p {
+  font-size: 18px;
+  max-width: 720px;
+  margin: 0 auto 45px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.cta-premium .btn {
+  padding: 16px 40px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #020617;
+  transition: all 0.35s ease;
+}
+
+.cta-premium .btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 50px rgba(255, 255, 255, 0.25);
+  background: #f8fafc;
+}
+
+.cta-premium::after {
+  content: "";
+  position: absolute;
+  bottom: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.08),
+    transparent 70%
+  );
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* ==================================================
+   MOBILE OPTIMIZATION
+================================================== */
+@media (max-width: 991px) {
+  .service-hero {
+    padding: 140px 20px 100px;
+  }
+
+  .service-hero h1 {
+    font-size: 36px;
+  }
+
+  .service-hero p {
+    font-size: 16px;
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+
+  .process-card {
+    padding: 32px 22px;
+  }
+
+  .cta-premium h2 {
+    font-size: 34px;
+  }
+}

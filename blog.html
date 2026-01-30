@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <title>Blog — Digikeycentro</title>
+    <link rel="icon" href="img/favicon.png" type="image/png" sizes="16x16" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/themify-icons.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/blog.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+  <!-- HEADER -->
+  <div id="site-header"></div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- HERO -->
+    <section class="blog-hero">
+      <div class="container text-center">
+        <span class="badge badge-light mb-3">Insights</span>
+        <h1>Digital Marketing Insights & Case Studies</h1>
+        <p class="lead">
+          Actionable articles, growth frameworks and real-world case studies
+          from our experts.
+        </p>
+      </div>
+    </section>
+
+    <!-- BLOG LIST -->
+    <section class="blog-section">
+      <div class="container">
+        <div class="row">
+
+          <!-- SIDEBAR (LEFT DESKTOP, BOTTOM MOBILE) -->
+          <aside class="col-lg-4 order-lg-1 order-2">
+            <div class="blog-sidebar">
+
+              <!-- Search -->
+              <div class="blog-widget">
+                <input type="text" placeholder="Search articles..." />
+              </div>
+
+              <!-- Categories -->
+              <div class="blog-widget">
+                <h5>Categories</h5>
+                <ul>
+                  <li><a href="#">Social Marketing <span>12</span></a></li>
+                  <li><a href="#">SEO <span>9</span></a></li>
+                  <li><a href="#">CRO <span>6</span></a></li>
+                  <li><a href="#">PPC <span>7</span></a></li>
+                  <li><a href="#">Branding <span>4</span></a></li>
+                </ul>
+              </div>
+
+              <!-- Recent -->
+              <div class="blog-widget">
+                <h5>Recent Posts</h5>
+                <ul class="recent-posts">
+                  <li><a href="#">How to build a social strategy</a></li>
+                  <li><a href="#">The 2026 SEO checklist</a></li>
+                  <li><a href="#">CRO quick wins</a></li>
+                </ul>
+              </div>
+
+            </div>
+          </aside>
+
+          <!-- POSTS -->
+          <div class="col-lg-8 order-lg-2 order-1">
+
+            <!-- Blog Card -->
+            <article class="blog-card">
+              <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?w=900&q=80&auto=format" alt="">
+              <div class="content">
+                <span class="tag tag-social">Social</span>
+                <h3>How to build a social media strategy that converts</h3>
+                <p>
+                  A step-by-step guide to planning campaigns, testing creatives
+                  and scaling performance.
+                </p>
+                <a href="blog-single.html" class="read-more">Read more →</a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <img src="https://images.unsplash.com/photo-1562577309-2592ab84b1bc?w=900&q=80&auto=format" alt="">
+              <div class="content">
+                <span class="tag tag-seo">SEO</span>
+                <h3>The 2026 SEO checklist for growing organic traffic</h3>
+                <p>
+                  Technical SEO, content optimization and authority building
+                  explained clearly.
+                </p>
+                <a href="blog-single.html" class="read-more">Read more →</a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=900&q=80&auto=format" alt="">
+              <div class="content">
+                <span class="tag tag-cro">CRO</span>
+                <h3>Conversion rate optimisation: quick wins & experiments</h3>
+                <p>
+                  Practical UX improvements and A/B testing frameworks you can
+                  apply immediately.
+                </p>
+                <a href="blog-single.html" class="read-more">Read more →</a>
+              </div>
+            </article>
+
+            <!-- Pagination -->
+            <div class="blog-pagination">
+              <a href="#">Previous</a>
+              <a class="active" href="#">1</a>
+              <a href="#">2</a>
+              <a href="#">3</a>
+              <a href="#">Next</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="blog-cta">
+      <div class="container text-center">
+        <h2>Want content like this for your brand?</h2>
+        <p>
+          We create SEO-first, conversion-focused content that attracts the
+          right audience.
+        </p>
+        <a href="contact.html#contactForm" class="btn btn-danger btn-lg">
+          Talk to Content Experts
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <div id="site-footer"></div>
+
+<!-- Back to Top -->
+    <button class="back-to-top-btn" aria-label="Back to top">
+  <i class="ti-arrow-up"></i>
+</button>
+
+
+    <!-- floating buttons -->
+    <a
+  href="https://wa.me/919226766584?text=Hello%20DigiKey%20Centro%20Team,%0A%0AI%20am%20interested%20in%20your%20digital%20services%20and%20would%20like%20to%20discuss%20my%20business%20requirements.%0A%0APlease%20let%20me%20know%20the%20next%20steps.%0A%0AThank%20you."
+  target="_blank"
+  class="whatsapp-float"
+  aria-label="Chat on WhatsApp"
+>
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+  <!-- HEADER & FOOTER LOAD -->
+  <script>
+    fetch("/includes/header.html")
+      .then(r => r.text())
+      .then(d => document.getElementById("site-header").innerHTML = d);
+
+    fetch("/includes/footer.html")
+      .then(r => r.text())
+      .then(d => document.getElementById("site-footer").innerHTML = d);
+  </script>
+</body>
+    <!-- JS -->
+    <script src="/js/popper.min.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

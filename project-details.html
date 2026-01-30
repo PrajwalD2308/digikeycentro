@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Case Study — Digikeycentro</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/portfolio.css" />
+  </head>
+
+  <body class="case-study-page">
+    <!-- BACK BUTTON -->
+    <div class="case-back">
+      <a href="portfolio.html">← Back to Portfolio</a>
+    </div>
+
+    <!-- CONTENT -->
+    <main class="case-wrapper">
+      <section class="case-hero">
+        <span class="case-tag" id="caseCategory"></span>
+        <h1 id="caseTitle"></h1>
+        <p id="caseSubtitle"></p>
+      </section>
+
+      <section class="case-image">
+        <img id="caseImage" src="" alt="Case Study Image" />
+      </section>
+
+      <section class="case-content">
+        <h3>Project Overview</h3>
+        <p id="caseOverview"></p>
+
+        <h3>What We Did</h3>
+        <ul id="caseList"></ul>
+
+        <h3>Results</h3>
+        <div class="case-results" id="caseResults"></div>
+      </section>
+    </main>
+
+    <!-- DATA SCRIPT -->
+    <script>
+      const cases = {
+        "social-retail": {
+          category: "Social Media",
+          title: "Social Campaign — Local Retail",
+          subtitle: "Paid Ads & Creative Strategy",
+          image:
+            "https://images.unsplash.com/photo-1557838923-2985c318be48?w=1200&q=80",
+          overview:
+            "We helped a local retail brand drive footfall and online engagement using high-performing social media ads.",
+          points: [
+            "Audience targeting & research",
+            "Creative ad production",
+            "Paid social campaigns",
+            "Weekly optimization",
+          ],
+          results: ["+320% Reach", "+180% Leads", "-40% CPL"],
+        },
+
+        "seo-ecommerce": {
+          category: "SEO",
+          title: "SEO Recovery — Ecommerce",
+          subtitle: "Technical SEO & Content",
+          image:
+            "https://images.unsplash.com/photo-1562577309-2592ab84b1bc?w=1200&q=80",
+          overview:
+            "Recovered lost rankings and improved organic revenue for an ecommerce store.",
+          points: [
+            "Technical SEO audit",
+            "Keyword recovery",
+            "Content optimization",
+            "Performance tracking",
+          ],
+          results: ["+210% Traffic", "+140% Sales", "Top 3 Rankings"],
+        },
+
+        "web-saas": {
+          category: "Web",
+          title: "Website Revamp — SaaS",
+          subtitle: "UX, Speed & Conversion",
+          image:
+            "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200&q=80",
+          overview:
+            "Redesigned a SaaS website to improve conversions and performance.",
+          points: [
+            "UX redesign",
+            "Speed optimization",
+            "Landing page improvements",
+          ],
+          results: ["+95% Conversions", "-50% Bounce Rate"],
+        },
+
+        "branding-food": {
+          category: "Branding",
+          title: "Brand Identity — Food Brand",
+          subtitle: "Naming, Logo & Visuals",
+          image:
+            "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&q=80",
+          overview: "Created a complete visual identity for a food startup.",
+          points: [
+            "Brand strategy",
+            "Logo & packaging design",
+            "Visual guidelines",
+          ],
+          results: ["Strong Brand Recall", "Retail Ready Identity"],
+        },
+
+        "growth-d2c": {
+          category: "Growth",
+          title: "Integrated Growth — D2C",
+          subtitle: "SEO + Social Performance",
+          image:
+            "https://images.unsplash.com/photo-1559526324-593bc073d938?w=1200&q=80",
+          overview: "Scaled a D2C brand using SEO and paid social.",
+          points: [
+            "SEO growth strategy",
+            "Paid social funnels",
+            "Analytics & CRO",
+          ],
+          results: ["4X Revenue", "3X ROAS"],
+        },
+
+        "launch-app": {
+          category: "Launch",
+          title: "Product Launch — Mobile App",
+          subtitle: "Landing Page & Campaign",
+          image:
+            "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=1200&q=80",
+          overview: "Launched a mobile app with high-converting landing pages.",
+          points: [
+            "Launch landing page",
+            "Paid acquisition",
+            "Conversion tracking",
+          ],
+          results: ["50k+ Installs", "Low CPI"],
+        },
+
+        "content-seo": {
+          category: "SEO",
+          title: "Content SEO — Publishing",
+          subtitle: "Editorial Growth Strategy",
+          image:
+            "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=80",
+          overview: "Scaled organic traffic using long-form SEO content.",
+          points: ["Editorial planning", "SEO optimization", "Content audits"],
+          results: ["5X Traffic", "Authority Growth"],
+        },
+
+        "performance-leads": {
+          category: "Performance",
+          title: "Performance Ads — Lead Gen",
+          subtitle: "Paid Search & Funnels",
+          image:
+            "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80",
+          overview: "Generated high-quality leads using performance marketing.",
+          points: [
+            "Paid search campaigns",
+            "Funnel optimization",
+            "Tracking & analytics",
+          ],
+          results: ["-35% CPA", "High Intent Leads"],
+        },
+
+        "packaging-retail": {
+          category: "Branding",
+          title: "Packaging & POS — Retail",
+          subtitle: "Packaging & In-Store Design",
+          image:
+            "https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1200&q=80",
+          overview: "Designed retail packaging and POS material.",
+          points: ["Packaging design", "Retail branding", "POS creatives"],
+          results: ["Improved Shelf Impact"],
+        },
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id");
+
+      const data = cases[id];
+      if (data) {
+        document.getElementById("caseCategory").innerText = data.category;
+        document.getElementById("caseTitle").innerText = data.title;
+        document.getElementById("caseSubtitle").innerText = data.subtitle;
+        document.getElementById("caseImage").src = data.image;
+        document.getElementById("caseOverview").innerText = data.overview;
+
+        const list = document.getElementById("caseList");
+        data.points.forEach((p) => (list.innerHTML += `<li>${p}</li>`));
+
+        const results = document.getElementById("caseResults");
+        data.results.forEach((r) => {
+          results.innerHTML += `<div><strong>${r}</strong></div>`;
+        });
+      }
+    </script>
+  </body>
+</html>

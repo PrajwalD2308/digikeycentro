@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Env files (future safety)
+.env
+.env.*
+
+# Node (only if you ever use it later)
+node_modules/
+
+# Cache / temp
+.cache/
+.temp/
